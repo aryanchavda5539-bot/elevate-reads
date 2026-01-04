@@ -1,0 +1,26 @@
+{
+  "name": "ai-lead-generation-agent",
+  "version": "1.0.0",
+  "description": "Autonomous AI agent for lead generation and email marketing",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "prospect": "node src/cli/prospect.js",
+    "email": "node src/cli/email.js",
+    "monitor": "node src/cli/monitor.js",
+    "report": "node src/cli/report.js"
+  },
+  "keywords": ["ai", "lead-generation", "email-marketing", "automation"],
+  "author": "Elevate Reads",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "nodemailer": "^6.9.7",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^5.1.6",
+    "anthropic": "^0.27.0"
+  }
+}
