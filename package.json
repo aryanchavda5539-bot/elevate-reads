@@ -1,0 +1,23 @@
+{
+  "name": "elevate-reads-ai-agent",
+  "version": "1.0.0",
+  "description": "Autonomous AI agent for automated lead generation for email marketing agency",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Tests not implemented yet\"",
+    "setup": "node src/setup.js"
+  },
+  "keywords": ["ai-agent", "lead-generation", "email-marketing", "automation"],
+  "author": "Elevate Reads",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.7",
+    "openai": "^4.20.0"
+  }
+}
